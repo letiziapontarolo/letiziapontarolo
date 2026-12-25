@@ -74,10 +74,10 @@ I'm a Master's student in Computer Engineering with a strong interest in softwar
 
 ## 🚀 Featured Projects
 
-- 🚇 **[Race the Rails](https://github.com/letiziapontarolo/race-the-rails)** — Full-stack web game featuring timed route planning, randomized events, and a leaderboard.  
+- 🚇 **[Race the Rails](https://github.com/letiziapontarolo/race-the-rails)** - Full-stack web game featuring timed route planning, randomized events, and a leaderboard.  
   `React` · `Node.js` · `Express` · `SQLite`
 
-- 🛒 **[EZShop](https://github.com/letiziapontarolo/ezshop)** — Retail management system, focusing on backend development and testing.  
+- 🛒 **[EZShop](https://github.com/letiziapontarolo/ezshop)** - Retail management system, focusing on backend development and testing.  
   `Python` · `FastAPI` · `SQLite`
 
 ---
